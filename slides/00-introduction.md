@@ -25,6 +25,8 @@ transition: slide
 
 
 # 🦀 Rust Fundamentals Workshop
+## Prof. Dr. Gian Ricardo Berkenbrock
+## Prof. Dr. Ulrich Margull
 
 ---
 

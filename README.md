@@ -21,6 +21,8 @@ transition: slide
 
 # Embedded Rust Workshop 
 ## Embedded Systems Laboratory - THI
+## Prof. Dr. Gian Ricardo Berkenbrock
+## Prof. Dr. Ulrich Margull
 
 ---
 
