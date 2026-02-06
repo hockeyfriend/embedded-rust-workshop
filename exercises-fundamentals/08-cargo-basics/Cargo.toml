@@ -1,0 +1,12 @@
+[package]
+name = "cargo-basics"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+serde = { workspace = true, features = ["derive"] }
+serde_json = { workspace = true }
+
+[[bin]]
+name = "cargo-basics"
+path = "src/main.rs"

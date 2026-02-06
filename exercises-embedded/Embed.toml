@@ -1,0 +1,13 @@
+[default.general]
+chip = "STM32F407VGTx"
+
+[default.rtt]
+enabled = true
+show_timestamps = true
+log_format = "Defmt"
+
+[default.gdb]
+enabled = false
+
+[default.probe]
+protocol = "swd"

@@ -1,0 +1,17 @@
+{
+    "recommendations": [
+        "rust-lang.rust-analyzer",
+        "vadimcn.vscode-lldb",
+        "tamasfe.even-better-toml",
+        "usernamehw.errorlens",
+        "hdevalke.rust-test-lens",
+        "ms-vscode.hexeditor",
+        "BarbossHack.crates-io",
+        "cschlosser.doxdocgen",
+        "ark120202.cargo",
+        "marus25.cortex-debug",
+        "fill-labs.dependi",
+        "marp-team.marp-vscode",
+        "MermaidChart.vscode-mermaid-chart"
+    ]
+}

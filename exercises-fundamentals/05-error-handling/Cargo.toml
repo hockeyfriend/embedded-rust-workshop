@@ -1,0 +1,10 @@
+[package]
+name = "error-handling"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+
+[[bin]]
+name = "error-handling"
+path = "src/main.rs"

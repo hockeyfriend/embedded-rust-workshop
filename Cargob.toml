@@ -1,0 +1,23 @@
+[workspace]
+resolver = "3"
+members = ["exercises-fundamentals/*", "demos/ownership-demo"]
+exclude = ["exercises-embedded/**"]
+
+[workspace.dependencies]
+# Part 1 dependencies
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+thiserror = "1.0"
+anyhow = "1.0"
+rand = "0.8"
+
+[profile.dev]
+opt-level = 0
+debug = true
+
+[profile.release]
+opt-level = 3
+debug = false
+
+[profile.dev.package."*"]
+opt-level = 3

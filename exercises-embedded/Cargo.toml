@@ -1,0 +1,30 @@
+[workspace]
+resolver = "3"
+members = [
+    "01-toolchain-setup",
+    "02-blinky-hal",
+    "03-pwm-led",
+    "04-accelerometer-read",
+]
+
+[workspace.dependencies]
+cortex-m = "0.7"
+cortex-m-rt = "0.7"
+embedded-hal = "0.2.7"
+panic-halt = "0.2"
+nb = "1.0"
+stm32f4xx-hal = { version = "0.17", features = ["stm2f407", "rt"] }
+defmt = "0.3"
+defmt-rtt = "0.4"
+cortex-m-semihosting = "0.5"
+
+[profile.dev]
+opt-level = 0
+debug = true
+
+[profile.release]
+opt-level = 3
+debug = false
+
+[profile.dev.package."*"]
+opt-level = 3
